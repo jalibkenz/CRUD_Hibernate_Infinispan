@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<infinispan>
+    <cache-container default-cache="localCache">
+        <local-cache name="localCache">
+            <memory max-count="1000"/>
+            <expiration lifespan="600000"/>
+        </local-cache>
+    </cache-container>
+</infinispan>
